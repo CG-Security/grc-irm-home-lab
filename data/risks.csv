@@ -1,0 +1,11 @@
+ID,Risk,Likelihood (1-5),Impact (1-5),Starting score,Starting level,Response,Controls,Likelihood after,Impact after,Remaining score,Remaining level,Owner
+R1,Staff enter confidential or restricted data,4,5,20,High,Reduce,"Approved tool, data rules, training, data loss prevention",2,5,10,Medium,Security
+R2,Staff trust a wrong answer (confabulation),4,4,16,High,Reduce,"Human review, limited uses, training with planted errors",2,4,8,Medium,Department managers
+R3,Staff keep using unapproved AI tools,5,4,20,High,Reduce,"Offer an approved tool, monitoring, site restrictions, no-blame survey",3,3,9,Medium,IT
+R4,Vendor uses company data to train models,3,5,15,High,Reduce,"Contract term required before scoring, yearly review",1,5,5,Low,Legal
+R5,Connected AI reveals files that were shared too widely,4,4,16,High,Avoid,"Connectors off at launch, permission cleanup before any review",1,4,4,Low,IT
+R6,Hidden instructions in a file or web page manipulate the AI (prompt injection),3,4,12,Medium,Reduce,"No agent actions, connectors off, testing, human review",2,3,6,Low,Security
+R7,AI output treats people unfairly,3,5,15,High,Avoid,"No AI decisions about people, HR review",1,5,5,Low,HR
+R8,Published output copies protected work,2,4,8,Medium,Reduce,"Review before publishing, vendor contract terms",1,4,4,Low,Legal
+R9,"Vendor outage, price change or model change",3,3,9,Medium,Accept,"Non-AI fallback, exit plan, change notices",3,2,6,Low,AI program lead
+R10,Attackers use AI to send convincing phishing or fake voices,4,4,16,High,Reduce,"Awareness training, call-back checks for payment and access requests",3,3,9,Medium,Security

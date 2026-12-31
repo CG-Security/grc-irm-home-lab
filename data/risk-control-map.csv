@@ -1,0 +1,23 @@
+Risk ID,Control,Fit,Why
+R1,AT-2,Direct,Teaches staff what data they may enter
+R1,PL-4,Direct,Data rules are accepted before access
+R1,SI-4,Direct,Logs and alerts can show restricted data being entered
+R1,AC-20,Direct,Keeps work data out of personal AI accounts
+R2,AT-2,Partial,Training covers checking output; it does not make the output right
+R2,PL-4,Partial,Policy makes the user responsible for checking
+R3,AC-20,Direct,Restricts unapproved AI tools
+R3,SI-4,Direct,Shows use of unapproved AI sites
+R3,PL-4,Direct,Policy says which tool is approved
+R4,SA-9,Direct,Contract term bans training on company data
+R4,SR-6,Direct,Vendor data terms are reviewed before purchase and yearly
+R5,AC-6,Direct,Limits which files the AI can reach
+R5,CM-7,Direct,Connectors are off at launch
+R6,CM-7,Direct,Connectors and agent actions are off
+R6,AC-6,Direct,Limits the damage if a hidden instruction works
+R7,PL-4,Partial,Policy bans AI decisions about people; 800-53 has no direct fairness control
+R8,PL-4,Partial,Policy requires review before publishing
+R8,SA-9,Partial,Vendor contract terms cover output
+R9,CP-2,Direct,Non-AI fallback and exit plan
+R9,SA-9,Direct,Contract requires notice of changes
+R10,AT-2,Direct,Covers phishing and fake voices; see enhancement AT-2(3)
+R10,IR-6,Direct,Fast reports limit the damage

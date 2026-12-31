@@ -1,0 +1,11 @@
+Control,NIST title,How Cedar Valley applies it,Owner
+AC-6,Least Privilege,AI connectors can only reach files a user is meant to see; admin accounts are few and separate,IT
+AC-20,Use of External Systems,Personal AI accounts are not allowed for work; unapproved AI sites are restricted,IT
+AT-2,Literacy Training and Awareness,"Staff finish AI training before access, including phishing and fake voices",Security
+CM-7,Least Functionality,"Connectors, agents and public sharing are off at launch",IT
+CP-2,Contingency Plan,A non-AI way to do important work and an exit plan are documented,AI program lead
+IR-6,Incident Reporting,Staff report AI mistakes and suspicious messages quickly to security,Security
+PL-4,Rules of Behavior,Staff accept the AI acceptable use policy before access,AI program lead
+SA-9,External System Services,The AI vendor contract bans training on company data and requires change notices,Legal
+SI-4,System Monitoring,AI audit logs reach the SIEM; unapproved AI use is reviewed,Security
+SR-6,Supplier Assessments and Reviews,The AI vendor is assessed before purchase and every year,Security

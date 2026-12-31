@@ -1,0 +1,143 @@
+urn: urn:cedar-valley-lab:risk:library:cvs-ai-10
+locale: en
+ref_id: cvs-ai-10
+name: Cedar Valley AI controls (lab)
+description: Ten NIST SP 800-53 Rev 5 controls selected for a fictional company. Descriptions
+  are lab wording, not NIST text.
+copyright: MIT. NIST control IDs and titles are from SP 800-53 Rev 5.
+version: 1
+publication_date: '2026-12-31'
+provider: cedar-valley-lab
+packager: cedar-valley-lab
+objects:
+  framework:
+    urn: urn:cedar-valley-lab:risk:framework:cvs-ai-10
+    ref_id: cvs-ai-10
+    name: Cedar Valley AI controls (lab)
+    description: Ten selected NIST SP 800-53 Rev 5 controls.
+    requirement_nodes:
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:ac-6
+      assessable: true
+      depth: 1
+      ref_id: AC-6
+      name: Least Privilege
+      description: 'AI connectors can only reach files a user is meant to see; admin
+        accounts are few and separate.
+
+
+        Test CT-01: Compare the AI admin list with approved admins.
+
+
+        Pass if: Every admin is approved and uses a separate account.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:ac-20
+      assessable: true
+      depth: 1
+      ref_id: AC-20
+      name: Use of External Systems
+      description: 'Personal AI accounts are not allowed for work; unapproved AI sites
+        are restricted.
+
+
+        Test CT-02: Review the web filter rule and approved exceptions.
+
+
+        Pass if: Unapproved AI sites are restricted and each exception has an approval.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:at-2
+      assessable: true
+      depth: 1
+      ref_id: AT-2
+      name: Literacy Training and Awareness
+      description: 'Staff finish AI training before access, including phishing and
+        fake voices.
+
+
+        Test CT-03: Compare training and access dates for all 40 pilot users.
+
+
+        Pass if: Every user finished training on or before the day access was granted.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:cm-7
+      assessable: true
+      depth: 1
+      ref_id: CM-7
+      name: Least Functionality
+      description: 'Connectors, agents and public sharing are off at launch.
+
+
+        Test CT-04: Review the AI tool''s feature settings.
+
+
+        Pass if: Connectors, agents and public sharing are off.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:cp-2
+      assessable: true
+      depth: 1
+      ref_id: CP-2
+      name: Contingency Plan
+      description: 'A non-AI way to do important work and an exit plan are documented.
+
+
+        Test CT-05: Read the fallback and exit plan.
+
+
+        Pass if: Plan names an owner, a non-AI process and exit steps.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:ir-6
+      assessable: true
+      depth: 1
+      ref_id: IR-6
+      name: Incident Reporting
+      description: 'Staff report AI mistakes and suspicious messages quickly to security.
+
+
+        Test CT-06: Walk through a sample report from staff to security.
+
+
+        Pass if: Report reached security within the time Cedar Valley set.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:pl-4
+      assessable: true
+      depth: 1
+      ref_id: PL-4
+      name: Rules of Behavior
+      description: 'Staff accept the AI acceptable use policy before access.
+
+
+        Test CT-07: Compare policy acceptance and access dates for all 40 pilot users.
+
+
+        Pass if: Every user accepted the policy on or before the day access was granted.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:sa-9
+      assessable: true
+      depth: 1
+      ref_id: SA-9
+      name: External System Services
+      description: 'The AI vendor contract bans training on company data and requires
+        change notices.
+
+
+        Test CT-08: Check the contract terms.
+
+
+        Pass if: Contract bans training on company data and requires change notices.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:si-4
+      assessable: true
+      depth: 1
+      ref_id: SI-4
+      name: System Monitoring
+      description: 'AI audit logs reach the SIEM; unapproved AI use is reviewed.
+
+
+        Test CT-09: Trace a sample login and file upload from the AI tool to the SIEM.
+
+
+        Pass if: Both events appear in the SIEM.'
+    - urn: urn:cedar-valley-lab:risk:req_node:cvs-ai-10:sr-6
+      assessable: true
+      depth: 1
+      ref_id: SR-6
+      name: Supplier Assessments and Reviews
+      description: 'The AI vendor is assessed before purchase and every year.
+
+
+        Test CT-10: Check the vendor assessment and next review date.
+
+
+        Pass if: Assessment was done before purchase and the next review is within
+        a year.'

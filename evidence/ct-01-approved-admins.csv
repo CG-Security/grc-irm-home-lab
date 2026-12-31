@@ -1,0 +1,4 @@
+user_id,role,approved_for_ai_admin
+CVS-101,Identity administrator,Yes
+CVS-102,Security analyst,Yes
+CVS-103,AI program lead backup,Yes

@@ -1,0 +1,2 @@
+exception_id,user_id,reason,approved_by,approval_date,end_date
+EX-01,CVS-102,Security review of shadow AI sites,Security Manager,2026-12-10,2027-03-10

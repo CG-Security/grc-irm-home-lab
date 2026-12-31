@@ -1,0 +1,4 @@
+rule_id,site_group,applies_to,action,exception_id
+WF-20,Unapproved AI sites,All staff,Block,
+WF-21,Unapproved AI sites,CVS-102,Allow,EX-01
+WF-22,Approved AI assistant,AI pilot group,Allow,
