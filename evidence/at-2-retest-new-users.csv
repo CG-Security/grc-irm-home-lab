@@ -1,0 +1,11 @@
+user_id,department,policy_accepted,training_completed,access_granted,access_now
+CVS-041,Finance,2026-12-24,2026-12-27,2026-12-29,Active
+CVS-042,HR,2026-12-26,2026-12-24,2026-12-29,Active
+CVS-043,IT,2026-12-27,2026-12-26,2026-12-29,Active
+CVS-044,Legal,2026-12-27,2026-12-25,2026-12-29,Active
+CVS-045,Operations,2026-12-25,2026-12-27,2026-12-29,Active
+CVS-046,Sales,2026-12-27,,,Not granted
+CVS-047,Support,2026-12-27,2026-12-25,2026-12-29,Active
+CVS-048,Facilities,2026-12-26,2026-12-29,2026-12-29,Active
+CVS-049,Finance,2026-12-25,2026-12-29,2026-12-29,Active
+CVS-050,HR,2026-12-25,2026-12-26,2026-12-29,Active

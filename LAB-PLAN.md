@@ -78,7 +78,7 @@ Start with CT-03 and CT-07. Both use `evidence/pilot-access-records.csv`, which 
 2. Set a severity, owner and due date. Explain the severity.
 3. Write the fix. It should correct the users found **and** stop it happening again.
 4. Move the finding through identified, assigned, in progress and resolved.
-5. Retest with new evidence. Only then set it to closed.
+5. Retest with the `at-2-retest` files in `evidence/`. Only then set it to closed.
 6. Lower a risk's current score only when all its controls have passed.
 
 **Done when:** the finding is closed with retest evidence attached.

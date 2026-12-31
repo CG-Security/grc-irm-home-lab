@@ -9,3 +9,4 @@ CT-07,PL-4,Examine,Compare policy acceptance and access dates for all 40 pilot u
 CT-08,SA-9,Examine,Check the contract terms,evidence/ct-08-contract-extract.md,Contract bans training on company data and requires change notices,,,,
 CT-09,SI-4,Test,Trace a sample login and file upload from the AI tool to the SIEM,evidence/ct-09-ai-tool-log.csv; evidence/ct-09-siem-extract.csv,Both events appear in the SIEM,,,,
 CT-10,SR-6,Examine,Check the vendor assessment and next review date,evidence/ct-10-vendor-assessment.md,Assessment was done before purchase and the next review is within a year,,,,
+CT-03R,AT-2,Examine,Retest after the fix: check the 40 pilot users and the first 10 new users,evidence/at-2-retest-pilot-users.csv; evidence/at-2-retest-new-users.csv; evidence/at-2-retest-activity-review.md,Every user with access now has completed training; every new user had a signed policy and training on or before the access date,,,,
